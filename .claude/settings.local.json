@@ -20,7 +20,10 @@
       "Bash(git push -u origin claude/hardcore-murdock)",
       "Bash(gh pr:*)",
       "Bash(git add _shared/__init__.py _shared/text.py review_engine/engine.py tests/test_engine.py tests/test_text.py)",
-      "Bash(git push origin claude/hardcore-murdock)"
+      "Bash(git push origin claude/hardcore-murdock)",
+      "Bash(git add review_engine/backends/local.py review_engine/config.py review_engine/engine.py review_engine/__main__.py streamlit_app.py requirements.txt tests/test_local_backend.py)",
+      "Bash(git add README.md environment.yml)",
+      "Bash(git push)"
     ]
   }
 }
